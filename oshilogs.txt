@@ -12,47 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Laika =====
-[1]Laika       |14:00:39 | 29-11-2026| login OK @laikasilvi | score=3620 rank=2172
-[1]Laika       |14:00:39 | 29-11-2026| serverTime=2026-11-29T14:00:38.000Z local=2026-11-29T14:00:39.007Z
+[1]Laika       |16:41:23 | 30-11-2026| login OK @laikasilvi | score=3680 rank=2148
+[1]Laika       |16:41:23 | 30-11-2026| serverTime=2026-11-30T16:41:23.000Z local=2026-11-30T16:41:23.466Z
 --> [1]Laika menjalankan: Claim Daily
-[1]Laika       |14:00:47 | 29-11-2026| daily ERROR: daily http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
---> [1]Laika menjalankan: Auto All Tasks (7 pending)
-[1]Laika       |14:00:48 | 29-11-2026| [1/7] 2331b263 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/laikasilvi/status/2127039597891019146
-[1]Laika       |14:00:48 | 29-11-2026| delay 10s...
-[1]Laika       |14:01:00 | 29-11-2026| [2/7] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/laikasilvi/status/2127039500729862241
-[1]Laika       |14:01:00 | 29-11-2026| delay 10s...
-[1]Laika       |14:01:11 | 29-11-2026| [3/7] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/laikasilvi/status/2127039819362764020
-[1]Laika       |14:01:11 | 29-11-2026| delay 10s...
-[1]Laika       |14:01:26 | 29-11-2026| [4/7] cf66ed7b (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/laikasilvi/status/2127039951924905111
-[1]Laika       |14:01:26 | 29-11-2026| delay 10s...
-[1]Laika       |14:01:37 | 29-11-2026| [5/7] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/laikasilvi/status/2127039828323945901
-[1]Laika       |14:01:37 | 29-11-2026| delay 10s...
-[1]Laika       |14:01:50 | 29-11-2026| [6/7] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/laikasilvi/status/2127039902444937643
-[1]Laika       |14:01:50 | 29-11-2026| delay 10s...
-[1]Laika       |14:02:01 | 29-11-2026| [7/7] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/laikasilvi/status/2127039853039136592
-[1]Laika       |14:02:01 | 29-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Laika       |14:02:02 | 29-11-2026| [1/1] 2331b263 (reply) verify GAGAL http=429 resp={"error":"提出の間隔を10秒ほどあけて、もう一度お試しください。"} | proof=https://x.com/laikasilvi/status/2127039994300942379
+[1]Laika       |16:41:25 | 30-11-2026| daily: OK +10 poin score=3690
+--> [1]Laika menjalankan: Auto All Tasks (10 pending)
+[1]Laika       |16:41:26 | 30-11-2026| [1/10] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442563065748088
+[1]Laika       |16:41:26 | 30-11-2026| delay 10s...
+[1]Laika       |16:41:38 | 30-11-2026| [2/10] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442656814653142
+[1]Laika       |16:41:38 | 30-11-2026| delay 10s...
+[1]Laika       |16:41:49 | 30-11-2026| [3/10] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442639384240722
+[1]Laika       |16:41:49 | 30-11-2026| delay 10s...
+[1]Laika       |16:42:01 | 30-11-2026| [4/10] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442586708757479
+[1]Laika       |16:42:01 | 30-11-2026| delay 10s...
+[1]Laika       |16:42:12 | 30-11-2026| [5/10] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442468016353102
+[1]Laika       |16:42:12 | 30-11-2026| delay 10s...
+[1]Laika       |16:42:24 | 30-11-2026| [6/10] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442545353630626
+[1]Laika       |16:42:24 | 30-11-2026| delay 10s...
+[1]Laika       |16:42:37 | 30-11-2026| [7/10] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442627501848516
+[1]Laika       |16:42:37 | 30-11-2026| delay 10s...
+[1]Laika       |16:42:48 | 30-11-2026| [8/10] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442795187656652
+[1]Laika       |16:42:48 | 30-11-2026| delay 10s...
+[1]Laika       |16:43:00 | 30-11-2026| [9/10] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127442944031286169
+[1]Laika       |16:43:00 | 30-11-2026| delay 10s...
+[1]Laika       |16:43:12 | 30-11-2026| [10/10] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/laikasilvi/status/2127443046234271619
+[1]Laika       |16:43:12 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Laika       |16:43:14 | 30-11-2026| [1/1] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127380514701263 | proof=https://x.com/laikasilvi/status/2127443079372568245
 --> [1]Laika menjalankan: Watch Anime
-[1]Laika       |14:02:03 | 29-11-2026| watch: semua video sudah completed
+[1]Laika       |16:43:15 | 30-11-2026| watch: semua video sudah completed
 --> [1]Laika menjalankan: Read Article
-[1]Laika       |14:02:03 | 29-11-2026| news: 35/35 artikel selesai dibaca
-[1]Laika       |14:02:04 | 29-11-2026| mint eligibility: {"userId":"1780413539141984256","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@laikasilvina","status":"submitted","revision":"82b5055b-6fc1-4cfa-a42d-f642560fe
-[1]Laika       |14:02:04 | 29-11-2026| news: semua artikel sudah dibaca
+[1]Laika       |16:43:17 | 30-11-2026| news: 35/35 artikel selesai dibaca
+[1]Laika       |16:43:17 | 30-11-2026| mint eligibility: {"userId":"1780413539141984256","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@laikasilvina","status":"submitted","revision":"82b5055b-6fc1-4cfa-a42d-f642560fe
+[1]Laika       |16:43:17 | 30-11-2026| news: semua artikel sudah dibaca
 --> [1]Laika menjalankan: Quiz Anime
 --> [1]Laika menjalankan: Music Missions (realtime, bisa lama!)
-[1]Laika       |14:02:05 | 29-11-2026| music: kedua misi sudah tercapai, stop
-[1]Laika       |14:02:05 | 29-11-2026| mission music-listens-10: sudah diklaim
-[1]Laika       |14:02:05 | 29-11-2026| mission music-minutes-30: sudah diklaim
-[1]Laika       |14:02:05 | 29-11-2026| mission anime-completed-3: sudah diklaim
+[1]Laika       |16:43:19 | 30-11-2026| music: kedua misi sudah tercapai, stop
+[1]Laika       |16:43:20 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Laika       |16:43:20 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Laika       |16:43:20 | 30-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Laika menjalankan: Claim Missions
-[1]Laika       |14:02:06 | 29-11-2026| mission music-listens-10: sudah diklaim
-[1]Laika       |14:02:06 | 29-11-2026| mission music-minutes-30: sudah diklaim
-[1]Laika       |14:02:06 | 29-11-2026| mission anime-completed-3: sudah diklaim
+[1]Laika       |16:43:20 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Laika       |16:43:20 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Laika       |16:43:20 | 30-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Laika menjalankan: Check Eligibility
 
 --- eligibility [1]Laika ---
-  @laikasilvi | score=3620 rank=2172
-  tasks    [##########----------] 7/14
+  @laikasilvi | score=3680 rank=2148
+  tasks    [##########----------] 10/20
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -63,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Laika menjalankan: Read Manga
-[1]Laika       |14:02:08 | 29-11-2026| manga: 0/13 chapter belum completed
+[1]Laika       |16:43:23 | 30-11-2026| manga: 0/13 chapter belum completed
 --> [1]Laika menjalankan: Get Gift
-[1]Laika       |14:02:10 | 29-11-2026| gift: 3/12 belum diterima
-[1]Laika       |14:02:10 | 29-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Laika       |14:02:13 | 29-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Laika       |14:02:15 | 29-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laika       |16:43:26 | 30-11-2026| gift: 3/12 belum diterima
+[1]Laika       |16:43:26 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laika       |16:43:29 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laika       |16:43:32 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Laika menjalankan: Setup Profile
-[1]Laika       |14:02:18 | 29-11-2026| profile: bio="https://x.com/laikasilvi" fav=kagura rewardAt=1791690015
-[1]Laika       |14:02:18 | 29-11-2026| profile: bonus sudah diklaim, skip
+[1]Laika       |16:43:34 | 30-11-2026| profile: bio="https://x.com/laikasilvi" fav=kagura rewardAt=1791690015
+[1]Laika       |16:43:34 | 30-11-2026| profile: bonus sudah diklaim, skip
 --> [1]Laika menjalankan: Bind Wallet
-[1]Laika       |14:02:18 | 29-11-2026| wallet: sudah terikat 6E5wkHxgvo... (solana)
+[1]Laika       |16:43:35 | 30-11-2026| wallet: sudah terikat 6E5wkHxgvo... (solana)
 
 == RINGKASAN ==
-- Laika: daily=- | tasks OK 5/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Laika: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
